@@ -12,7 +12,7 @@
         <img src="images/remont0.webp" alt="Современная кухня-гостиная" class="header-img">
     </header>
 
-    <div class="swiper">
+    <div class="swiper" role="region" aria-label="Галерея интерьеров">
         <div class="swiper-wrapper">
             <div class="swiper-slide"><img src="images/remont1.webp" alt="Спальня в нейтральных тонах"></div>
             <div class="swiper-slide"><img src="images/remont2.webp" alt="Современная ванная комната"></div>
@@ -20,6 +20,12 @@
             <div class="swiper-slide"><img src="images/remont4.webp" alt="Светлая гостиная"></div>
         </div>
     </div>
+
+    <nav class="gallery-controls" aria-label="Управление галереей">
+        <button type="button" class="gallery-prev" aria-label="Предыдущее изображение">←</button>
+        <button type="button" class="gallery-autoplay">Пауза</button>
+        <button type="button" class="gallery-next" aria-label="Следующее изображение">→</button>
+    </nav>
 
     <section class="contacts">
         <h2>Контакты</h2>

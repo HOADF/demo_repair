@@ -49,6 +49,41 @@ header {
     box-shadow: 0 10px 20px rgba(0,0,0,0.5);
 }
 
+/* Управление каруселью и видимый клавиатурный фокус */
+.gallery-controls {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    margin: 0 15px 20px;
+}
+
+.gallery-controls button {
+    min-width: 44px;
+    min-height: 44px;
+    padding: 8px 14px;
+    background: #2d2d2d;
+    border: 1px solid #ff9900;
+    border-radius: 8px;
+    color: #fff;
+    font: inherit;
+    cursor: pointer;
+}
+
+.gallery-controls button:focus-visible {
+    outline: 3px solid #fff;
+    outline-offset: 3px;
+}
+
+.gallery-controls button:disabled {
+    opacity: 0.65;
+    cursor: default;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .swiper-slide, .swiper-wrapper { transition-duration: 0s !important; }
+}
+
 /* Блок контактов */
 .contacts { 
     background: #2d2d2d; 
