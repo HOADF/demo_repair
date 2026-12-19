@@ -9,26 +9,32 @@
 </head>
 <body>
     <header>
-        <img src="remont0.png" alt="Ремонт квартир" class="header-img">
+        <img src="images/remont0.webp" alt="Современная кухня-гостиная" class="header-img">
     </header>
 
-    <div class="swiper">
+    <div class="swiper" role="region" aria-label="Галерея интерьеров">
         <div class="swiper-wrapper">
-            <div class="swiper-slide"><img src="remont1.jpg" alt="Ремонт 1"></div>
-            <div class="swiper-slide"><img src="remont2.jpg" alt="Ремонт 2"></div>
-            <div class="swiper-slide"><img src="remont3.jpg" alt="Ремонт 3"></div>
-            <div class="swiper-slide"><img src="remont4.jpg" alt="Ремонт 4"></div>
+            <div class="swiper-slide"><img src="images/remont1.webp" alt="Спальня в нейтральных тонах"></div>
+            <div class="swiper-slide"><img src="images/remont2.webp" alt="Современная ванная комната"></div>
+            <div class="swiper-slide"><img src="images/remont3.webp" alt="Прихожая с тёплой подсветкой"></div>
+            <div class="swiper-slide"><img src="images/remont4.webp" alt="Светлая гостиная"></div>
         </div>
     </div>
 
+    <nav class="gallery-controls" aria-label="Управление галереей">
+        <button type="button" class="gallery-prev" aria-label="Предыдущее изображение">←</button>
+        <button type="button" class="gallery-autoplay">Пауза</button>
+        <button type="button" class="gallery-next" aria-label="Следующее изображение">→</button>
+    </nav>
+
     <section class="contacts">
         <h2>Контакты</h2>
-        <p>Адрес: г. Строителей, д. 1</p>
-        <p>Телефон: +7 (999) 000-00-00</p>
+        <p>Адрес: не указан (демо)</p>
+        <p>Телефон: не указан (демо)</p>
     </section>
 
     <footer>
-        <p>Демо-сайт. Изображения взяты с сайта <a href="https://www.pexels.com">Pexels</a> в демонстрационных целях.</p>
+        <p>Демо-сайт. Изображения интерьеров сгенерированы ИИ и не являются фотографиями реальных выполненных работ.</p>
     </footer>
 
     <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
